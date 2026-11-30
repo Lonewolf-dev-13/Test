@@ -294,7 +294,7 @@ img {
 .char-anchor {
   position: absolute;
   left: 53%;
-  bottom: 33.5%;
+  bottom: 32%;
   width: 17%;
   transform: translateX(-50%);
   pointer-events: none;
