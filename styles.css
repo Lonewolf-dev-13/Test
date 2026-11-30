@@ -294,8 +294,8 @@ img {
 .char-anchor {
   position: absolute;
   left: 53%;
-  bottom: 20%;
-  width: 15%;
+  bottom: 30.5%;
+  width: 17%;
   transform: translateX(-50%);
   pointer-events: none;
 }
@@ -781,6 +781,7 @@ h2 {
 
   .char-anchor {
     left: 50%;
+    bottom: 30.5%;
     width: 23%;
   }
 
