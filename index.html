@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LoneWolf · Digital Craft &amp; Web Studio</title>
-  <meta name="description" content="Original portfolio and landing page for LoneWolf — designing and building fast, tactile web experiences deployed on Vercel." />
+  <title>Kovidhan · Web Designer &amp; Developer</title>
+  <meta name="description" content="Portfolio of Kovidhan — crafting thoughtful digital interfaces, interactive web experiences, and fast production websites." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -12,12 +12,12 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="LoneWolf Home">
-      <svg class="brand__mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-        <rect x="2" y="2" width="32" height="32" rx="8" stroke="currentColor" stroke-width="2" />
-        <path d="M10 24L15.5 11L18 16.5L20.5 11L26 24H21.5L18 19.5L14.5 24H10Z" fill="currentColor" />
+    <a class="brand" href="#top" aria-label="Kovidhan Home">
+      <svg class="brand__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="9" stroke="currentColor" stroke-width="2" />
+        <path d="M12.5 11.5V28.5M12.5 20.5L26.5 11.5M18.5 16.7L27.5 28.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
-      <span class="brand__name">LoneWolf</span>
+      <span class="brand__name">Kovidhan</span>
     </a>
 
     <nav class="site-nav" aria-label="Main navigation">
@@ -43,134 +43,263 @@
       <a href="#contact" data-drawer-close>Contact</a>
     </nav>
     <div class="drawer__foot">
-      <a href="https://github.com/Lonewolf-dev-13/Test" target="_blank" rel="noopener noreferrer">GitHub · Lonewolf-dev-13</a>
+      <a href="mailto:kovidhansiva@gmail.com">kovidhansiva@gmail.com</a>
     </div>
   </div>
 
   <main id="top">
     <section class="hero">
       <div class="scene" aria-hidden="true">
-        <div class="scene__layer" data-depth="0.02">
-          <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice">
-            <defs>
-              <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#e4e4e2" />
-                <stop offset="100%" stop-color="#d5d5d0" />
-              </linearGradient>
-            </defs>
-            <rect width="1440" height="760" fill="url(#skyWash)" />
-            <circle cx="1090" cy="185" r="78" fill="#f2f1ed" />
-          </svg>
+        <div class="scene__sky" data-depth="0.015"></div>
+
+        <div class="scene__layer scene__layer--far" data-depth="0.03">
+          <img
+            src="./far.webp"
+            srcset="./far-w992.webp 992w, ./far.webp 2400w"
+            sizes="120vw"
+            alt=""
+            decoding="async"
+          />
         </div>
 
-        <div class="scene__layer" data-depth="0.045">
-          <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice">
-            <path d="M0 470 Q240 365 490 430 T980 390 T1440 440 L1440 760 L0 760 Z" fill="#cbcbc4" />
-          </svg>
+        <div class="scene__layer scene__layer--mid" data-depth="0.055">
+          <img
+            src="./mid.webp"
+            srcset="./mid-w992.webp 992w, ./mid.webp 2400w"
+            sizes="120vw"
+            alt=""
+            decoding="async"
+          />
         </div>
 
-        <div class="scene__layer" data-depth="0.08">
-          <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice">
-            <path d="M0 545 Q310 435 640 520 T1240 480 L1440 515 L1440 760 L0 760 Z" fill="#a8a8a0" />
-          </svg>
+        <div class="scene__layer scene__layer--near-left" data-depth="0.08">
+          <img
+            src="./near-left-half-v2.webp"
+            srcset="./near-left-half-v2-w816.webp 816w, ./near-left-half-v2.webp 1200w"
+            sizes="65vw"
+            alt=""
+            decoding="async"
+          />
         </div>
 
-        <div class="scene__layer" data-depth="0.12">
-          <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice">
-            <path d="M0 655 Q280 610 580 650 Q890 695 1170 615 Q1320 575 1440 620 L1440 760 L0 760 Z" fill="#32322e" />
-            <path d="M1078 552 C1086 534 1108 534 1116 552 L1125 630 L1069 630 Z" fill="#181816" />
-            <circle cx="1097" cy="524" r="15" fill="#181816" />
-          </svg>
+        <div class="scene__layer scene__layer--near-right" data-depth="0.08">
+          <img
+            src="./near-right-half-v2.webp"
+            srcset="./near-right-half-v2-w800.webp 800w, ./near-right-half-v2.webp 1200w"
+            sizes="65vw"
+            alt=""
+            decoding="async"
+          />
+        </div>
+
+        <div class="scene__layer scene__layer--rock" data-depth="0.11">
+          <img
+            src="./rock.webp"
+            srcset="./rock-w992.webp 992w, ./rock.webp 2400w"
+            sizes="120vw"
+            alt=""
+            decoding="async"
+          />
+        </div>
+
+        <div class="scene__layer scene__layer--char" data-depth="0.13">
+          <img class="char-img char-img--open" src="./med-far-open.webp" alt="" />
+          <img class="char-img char-img--closed" src="./med-far-closed.webp" alt="" />
+        </div>
+
+        <div class="scene__layer scene__layer--branch" data-depth="0.16">
+          <img
+            src="./branch-soft-v2.webp"
+            srcset="./branch-soft-v2-w848.webp 848w, ./branch-soft-v2-w1680.webp 1680w, ./branch-soft-v2.webp 2400w"
+            sizes="70vw"
+            alt=""
+            decoding="async"
+          />
         </div>
       </div>
+
+      <div class="hero__scrim" aria-hidden="true"></div>
 
       <div class="hero__inner">
-        <p class="eyebrow">Digital Craft · Web &amp; Interaction</p>
-        <h1>Thoughtful interfaces built with precision and speed.</h1>
+        <p class="eyebrow">Kovidhan · Web Designer &amp; Developer</p>
+        <h1>Design with clarity. Built with patience.</h1>
         <p class="hero__lead">
-          Designing clean editorial layouts, tactile motion, and fast production websites
-          connected directly from GitHub to Vercel.
+          I'm <strong>Kovidhan</strong> — crafting calm, tactile interfaces, responsive web experiences,
+          and fast production sites tailored from concept to launch.
         </p>
         <div class="hero__actions">
-          <a class="ink-btn" href="#work"><span>Explore Work</span></a>
-          <a class="ink-btn ink-btn--ghost" href="#profile"><span>About Studio</span></a>
+          <a class="ink-btn" href="#work"><span>View Selected Work</span></a>
+          <a class="ink-btn ink-btn--ghost" href="mailto:kovidhansiva@gmail.com"><span>kovidhansiva@gmail.com</span></a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="work" data-reveal>
-      <div class="section__head">
+    <div class="pond-divider" aria-hidden="true">
+      <img
+        src="./pond-band.webp"
+        srcset="./pond-band-w800.webp 800w, ./pond-band.webp 2400w"
+        sizes="100vw"
+        alt=""
+        loading="lazy"
+      />
+    </div>
+
+    <section class="section work-section" id="work">
+      <div class="section__head" data-reveal>
         <p class="eyebrow">Selected Work</p>
-        <h2>Recent builds &amp; visual experiments.</h2>
+        <h2>Layered web builds &amp; interactive showcases.</h2>
       </div>
-      <div class="cards">
-        <article class="card">
-          <span class="card__num">01</span>
-          <h3>Editorial Portfolio</h3>
-          <p>Layered parallax storytelling paired with crisp typography and lightweight edge delivery.</p>
-          <span class="card__tag">HTML · CSS · Motion</span>
+
+      <div class="work-grid">
+        <article class="work-card" data-reveal>
+          <div class="work-card__stage">
+            <img class="mock-layer mock-layer--back" src="./bigblue-mock-back.webp" alt="" loading="lazy" />
+            <img class="mock-layer mock-layer--mid" src="./bigblue-mock-mid.webp" alt="" loading="lazy" />
+            <img class="mock-layer mock-layer--front" src="./bigblue-mock-front.webp" alt="Big Blue Apartments website showcase" loading="lazy" />
+          </div>
+          <div class="work-card__body">
+            <span class="work-card__num">01 · Hospitality &amp; Booking</span>
+            <h3>Big Blue</h3>
+            <p>Coastal hospitality experience balancing full-bleed scenic photography with effortless booking navigation.</p>
+          </div>
         </article>
-        <article class="card">
-          <span class="card__num">02</span>
-          <h3>Design System</h3>
-          <p>Reusable tokens, accessible navigation drawers, and responsive layout primitives.</p>
-          <span class="card__tag">UI Systems · Tokens</span>
+
+        <article class="work-card" data-reveal>
+          <div class="work-card__stage">
+            <img class="mock-layer mock-layer--back" src="./arximastoras-mock-back.webp" alt="" loading="lazy" />
+            <img class="mock-layer mock-layer--mid" src="./arximastoras-mock-mid.webp" alt="" loading="lazy" />
+            <img class="mock-layer mock-layer--front" src="./arximastoras-mock-front.webp" alt="Arximastoras technical services showcase" loading="lazy" />
+          </div>
+          <div class="work-card__body">
+            <span class="work-card__num">02 · Service Platform</span>
+            <h3>Arximastoras</h3>
+            <p>High-clarity technical services portal focused on rapid conversion, clear typography, and mobile speed.</p>
+          </div>
         </article>
-        <article class="card">
-          <span class="card__num">03</span>
-          <h3>Edge Deployment</h3>
-          <p>Automated continuous delivery from GitHub commits to live global Vercel previews.</p>
-          <span class="card__tag">GitHub · Vercel</span>
+
+        <article class="work-card" data-reveal>
+          <div class="work-card__stage">
+            <img class="mock-layer mock-layer--back" src="./mgm-mock-back.webp" alt="" loading="lazy" />
+            <img class="mock-layer mock-layer--mid" src="./mgm-mock-mid.webp" alt="" loading="lazy" />
+            <img class="mock-layer mock-layer--front" src="./mgm-mock-front.webp" alt="MGM Dining website showcase" loading="lazy" />
+          </div>
+          <div class="work-card__body">
+            <span class="work-card__num">03 · Culinary Brand</span>
+            <h3>MGM Dining</h3>
+            <p>Atmospheric private-chef and dining storefront pairing editorial contrast with smooth reservations.</p>
+          </div>
         </article>
       </div>
     </section>
 
-    <section class="section section--split" id="profile" data-reveal>
-      <div>
-        <p class="eyebrow">Profile</p>
-        <h2>Crafting calm, memorable digital spaces.</h2>
-      </div>
-      <div class="prose">
-        <p>
-          Built under <strong>LoneWolf</strong>, this project combines a warm paper-toned aesthetic
-          with zero-dependency interactive motion. Every layer responds subtly to cursor depth
-          and scroll rhythm while keeping performance effortless.
-        </p>
-        <p>
-          Hosted from the <code>Test</code> repository on GitHub and continuously deployed on Vercel.
-        </p>
+    <section class="section profile-section" id="profile">
+      <div class="profile-grid">
+        <div class="profile-visual" data-reveal aria-hidden="true">
+          <img
+            class="profile-tree"
+            src="./tree.webp"
+            srcset="./tree-w624.webp 624w, ./tree.webp 1200w"
+            sizes="(max-width: 860px) 90vw, 44vw"
+            alt=""
+            loading="lazy"
+          />
+          <img class="petal petal--1" src="./petal-1.webp" alt="" loading="lazy" />
+          <img class="petal petal--2" src="./petal-2.webp" alt="" loading="lazy" />
+          <img class="petal petal--3" src="./petal-3.webp" alt="" loading="lazy" />
+          <img class="petal petal--4" src="./petal-5.webp" alt="" loading="lazy" />
+        </div>
+
+        <div class="profile-copy" data-reveal>
+          <p class="eyebrow">Profile</p>
+          <h2>Quiet structure, expressive detail.</h2>
+          <p>
+            Hi, I'm <strong>Kovidhan</strong>. I design and engineer websites that feel grounded,
+            intentional, and responsive across every screen size. From layered visual storytelling to
+            clean semantic code, every detail is tuned for clarity and speed.
+          </p>
+          <p>
+            Whether building a brand flagship, a portfolio, or an interactive landing page, I focus
+            on strong hierarchy, smooth motion, and reliable deployment.
+          </p>
+          <div class="blossom-strip" aria-hidden="true">
+            <img src="./blossom-bud.webp" alt="" loading="lazy" />
+            <img src="./blossom-half.webp" alt="" loading="lazy" />
+            <img src="./blossom-open.webp" alt="" loading="lazy" />
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="skills" data-reveal>
-      <div class="section__head">
+    <section class="section skills-section" id="skills">
+      <div class="section__head" data-reveal>
         <p class="eyebrow">Capabilities</p>
-        <h2>Tools &amp; disciplines.</h2>
+        <h2>Craft &amp; technical stack.</h2>
       </div>
-      <ul class="skill-grid">
-        <li><span>Interface Design</span><strong>Visual Hierarchy &amp; Layout</strong></li>
-        <li><span>Frontend Craft</span><strong>Semantic HTML, Modern CSS &amp; JS</strong></li>
-        <li><span>Motion</span><strong>Parallax Depth &amp; Scroll Reveals</strong></li>
-        <li><span>Shipping</span><strong>GitHub Workflows &amp; Vercel Edge</strong></li>
-      </ul>
+
+      <div class="skills-grid" data-reveal>
+        <article class="skill-card">
+          <img class="skill-card__accent" src="./perch-1.webp" alt="" loading="lazy" aria-hidden="true" />
+          <span class="skill-card__label">01 · Design</span>
+          <h3>UI / UX &amp; Visual Systems</h3>
+          <p>Editorial layouts, responsive grids, typographic pairing, and cohesive color tokens.</p>
+        </article>
+        <article class="skill-card">
+          <img class="skill-card__accent" src="./perch-2.webp" alt="" loading="lazy" aria-hidden="true" />
+          <span class="skill-card__label">02 · Frontend</span>
+          <h3>Semantic HTML, CSS &amp; JS</h3>
+          <p>Clean, accessible markup and lightweight client-side interactions with zero bloat.</p>
+        </article>
+        <article class="skill-card">
+          <img class="skill-card__accent" src="./blossom-half.webp" alt="" loading="lazy" aria-hidden="true" />
+          <span class="skill-card__label">03 · Motion</span>
+          <h3>Parallax &amp; Micro-Interactions</h3>
+          <p>Pointer-driven depth, scroll-triggered reveals, and reduced-motion accessibility.</p>
+        </article>
+        <article class="skill-card">
+          <img class="skill-card__accent" src="./blossom-open.webp" alt="" loading="lazy" aria-hidden="true" />
+          <span class="skill-card__label">04 · Delivery</span>
+          <h3>GitHub &amp; Vercel Edge</h3>
+          <p>Automated repository workflows, asset optimization, and instant global deployments.</p>
+        </article>
+      </div>
     </section>
 
-    <section class="section cta" id="contact" data-reveal>
-      <p class="eyebrow">Get in Touch</p>
-      <h2>Ready to customize and ship your next idea.</h2>
-      <div class="hero__actions">
-        <a class="ink-btn" href="https://github.com/Lonewolf-dev-13/Test" target="_blank" rel="noopener noreferrer">
-          <span>View Repository</span>
-        </a>
-        <a class="ink-btn ink-btn--ghost" href="#top"><span>Back to Top</span></a>
+    <div class="night-transition" aria-hidden="true">
+      <img src="./bleed-d.webp" alt="" loading="lazy" />
+    </div>
+
+    <section class="contact-lake" id="contact">
+      <div class="lake-bg" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 767px)" srcset="./lake-m-w736.webp 736w, ./lake-m.webp 1200w" />
+          <img src="./lake-d.webp" alt="" loading="lazy" />
+        </picture>
+        <img class="ripple ripple--1" src="./ripple-1.webp" alt="" loading="lazy" />
+        <img class="ripple ripple--2" src="./ripple-2.webp" alt="" loading="lazy" />
       </div>
+
+      <div class="contact-lake__inner" data-reveal>
+        <p class="eyebrow eyebrow--light">Contact</p>
+        <h2>Let's build something memorable together.</h2>
+        <p class="contact-lake__lead">
+          Reach out directly to discuss a project, collaboration, or custom build.
+        </p>
+        <div class="contact-lake__actions">
+          <a class="ink-btn ink-btn--paper" href="mailto:kovidhansiva@gmail.com">
+            <span>Email kovidhansiva@gmail.com</span>
+          </a>
+          <button class="ink-btn ink-btn--paper-ghost" type="button" data-copy-email="kovidhansiva@gmail.com">
+            <span>Copy Email</span>
+          </button>
+        </div>
+      </div>
+
+      <footer class="site-footer site-footer--dark">
+        <span>Kovidhan · <a href="mailto:kovidhansiva@gmail.com">kovidhansiva@gmail.com</a></span>
+        <span><a href="https://github.com/Lonewolf-dev-13/Test" target="_blank" rel="noopener noreferrer">GitHub</a> · Deployed on Vercel</span>
+      </footer>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <span>LoneWolf · Test</span>
-    <span>Deployed on Vercel</span>
-  </footer>
 
   <script src="./app.js" defer></script>
 </body>
