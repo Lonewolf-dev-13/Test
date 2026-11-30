@@ -93,18 +93,20 @@
         </div>
 
         <div class="scene__layer scene__layer--rock" data-depth="0.11">
-          <img
-            src="./rock.webp"
-            srcset="./rock-w992.webp 992w, ./rock.webp 2400w"
-            sizes="120vw"
-            alt=""
-            decoding="async"
-          />
-        </div>
-
-        <div class="scene__layer scene__layer--char" data-depth="0.13">
-          <img class="char-img char-img--open" src="./med-far-open.webp" alt="" />
-          <img class="char-img char-img--closed" src="./med-far-closed.webp" alt="" />
+          <div class="rock-stage">
+            <img
+              class="rock-img"
+              src="./rock.webp"
+              srcset="./rock-w992.webp 992w, ./rock.webp 2400w"
+              sizes="120vw"
+              alt=""
+              decoding="async"
+            />
+            <div class="char-anchor">
+              <img class="char-img char-img--open" src="./med-far-open.webp" alt="" />
+              <img class="char-img char-img--closed" src="./med-far-closed.webp" alt="" />
+            </div>
+          </div>
         </div>
 
         <div class="scene__layer scene__layer--branch" data-depth="0.16">

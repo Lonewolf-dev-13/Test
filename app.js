@@ -33,7 +33,7 @@ if (!reduceMotion && layers.length) {
 }
 
 // Gentle periodic blink for hero character
-const charLayer = document.querySelector(".scene__layer--char");
+const charLayer = document.querySelector(".char-anchor");
 if (!reduceMotion && charLayer) {
   setInterval(() => {
     charLayer.classList.add("is-blinking");

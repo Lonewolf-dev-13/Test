@@ -266,35 +266,58 @@ img {
   width: min(54vw, 740px);
 }
 
-.scene__layer--rock img {
-  bottom: -2%;
-  width: min(115vw, 1520px);
-}
-
-.scene__layer--char {
+.scene__layer--rock {
   display: flex;
   justify-content: center;
   align-items: flex-end;
 }
 
-.scene__layer--char .char-img {
+.rock-stage {
+  position: relative;
+  width: min(115vw, 1520px);
+  flex-shrink: 0;
+  margin-bottom: -1.5%;
+}
+
+.rock-stage .rock-img {
+  position: relative;
+  left: auto;
+  bottom: auto;
+  transform: none;
+  width: 100%;
+  height: auto;
+}
+
+.char-anchor {
   position: absolute;
-  bottom: clamp(3.2rem, 11vh, 6.5rem);
-  left: clamp(54%, 64vw, 70%);
+  left: 53%;
+  bottom: 32.5%;
+  width: 21%;
   transform: translateX(-50%);
-  width: clamp(190px, 23vw, 330px);
+  pointer-events: none;
+}
+
+.char-anchor .char-img {
+  position: relative;
+  left: auto;
+  bottom: auto;
+  transform: none;
+  width: 100%;
+  height: auto;
   transition: opacity 0.16s ease;
 }
 
-.char-img--closed {
+.char-anchor .char-img--closed {
+  position: absolute;
+  inset: 0;
   opacity: 0;
 }
 
-.scene__layer--char.is-blinking .char-img--open {
+.char-anchor.is-blinking .char-img--open {
   opacity: 0;
 }
 
-.scene__layer--char.is-blinking .char-img--closed {
+.char-anchor.is-blinking .char-img--closed {
   opacity: 1;
 }
 
@@ -705,10 +728,13 @@ h2 {
     padding-bottom: clamp(16rem, 36vh, 22rem);
   }
 
-  .scene__layer--char .char-img {
+  .rock-stage {
+    width: min(148vw, 920px);
+  }
+
+  .char-anchor {
     left: 50%;
-    bottom: 2.2rem;
-    width: clamp(165px, 42vw, 240px);
+    width: 23%;
   }
 
   .work-grid,
