@@ -102,7 +102,8 @@ a {
 }
 
 .ink-btn--ghost {
-  background: transparent;
+  background: rgba(228, 228, 226, 0.78);
+  backdrop-filter: blur(6px);
   color: var(--ink);
 }
 
@@ -189,6 +190,8 @@ a {
 .scene {
   position: absolute;
   inset: -4%;
+  z-index: 0;
+  isolation: isolate;
   pointer-events: none;
 }
 
@@ -206,11 +209,11 @@ a {
 
 .hero__inner {
   position: relative;
-  z-index: 2;
+  z-index: 10;
   max-width: var(--max-w);
   width: 100%;
   margin: 0 auto;
-  padding-bottom: clamp(4rem, 12vh, 9rem);
+  padding-bottom: clamp(7rem, 16vh, 11rem);
 }
 
 .eyebrow {
