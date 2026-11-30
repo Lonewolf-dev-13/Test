@@ -1,238 +1,177 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Welcome | Test</title>
-  <style>
-    :root {
-      --bg: #07090e;
-      --surface: rgba(255, 255, 255, 0.04);
-      --border: rgba(255, 255, 255, 0.1);
-      --text: #f3f6fc;
-      --muted: #9aa4b8;
-      --accent: #38bdf8;
-      --accent-2: #818cf8;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.16), transparent 40%),
-        radial-gradient(circle at 80% 30%, rgba(129, 140, 248, 0.16), transparent 42%),
-        var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      line-height: 1.6;
-    }
-
-    header {
-      max-width: 1040px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 28px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo {
-      font-weight: 700;
-      font-size: 1.15rem;
-      letter-spacing: -0.02em;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .logo-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      box-shadow: 0 0 16px rgba(56, 189, 248, 0.8);
-    }
-
-    .badge {
-      font-size: 0.82rem;
-      color: var(--muted);
-      border: 1px solid var(--border);
-      background: var(--surface);
-      padding: 6px 12px;
-      border-radius: 999px;
-    }
-
-    main {
-      flex: 1;
-      max-width: 1040px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 56px 24px 80px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .hero {
-      max-width: 700px;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--accent);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      margin-bottom: 16px;
-    }
-
-    h1 {
-      font-size: clamp(2.4rem, 6vw, 4.1rem);
-      font-weight: 800;
-      line-height: 1.08;
-      letter-spacing: -0.03em;
-      margin-bottom: 20px;
-      background: linear-gradient(135deg, #ffffff 30%, #94a3b8 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .subtitle {
-      font-size: 1.15rem;
-      color: var(--muted);
-      margin-bottom: 34px;
-      max-width: 58ch;
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 56px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 13px 22px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      text-decoration: none;
-      transition: transform 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #050811;
-    }
-
-    .btn-secondary {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-    }
-
-    .btn-secondary:hover {
-      border-color: rgba(255, 255, 255, 0.25);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
-      backdrop-filter: blur(8px);
-    }
-
-    .card h2 {
-      font-size: 1rem;
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
-
-    footer {
-      max-width: 1040px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 24px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.85rem;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-  </style>
+  <title>LoneWolf · Digital Craft &amp; Web Studio</title>
+  <meta name="description" content="Original portfolio and landing page for LoneWolf — designing and building fast, tactile web experiences deployed on Vercel." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header>
-    <div class="logo">
-      <span class="logo-dot"></span>
-      <span>Test</span>
-    </div>
-    <span class="badge">Deployed on Vercel</span>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="LoneWolf Home">
+      <svg class="brand__mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="32" height="32" rx="8" stroke="currentColor" stroke-width="2" />
+        <path d="M10 24L15.5 11L18 16.5L20.5 11L26 24H21.5L18 19.5L14.5 24H10Z" fill="currentColor" />
+      </svg>
+      <span class="brand__name">LoneWolf</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#top">Home</a>
+      <a href="#work">Work</a>
+      <a href="#profile">Profile</a>
+      <a href="#skills">Skills</a>
+      <a class="ink-btn ink-btn--sm" href="#contact"><span>Contact</span></a>
+    </nav>
+
+    <button class="burger" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+      <span></span>
+      <span></span>
+    </button>
   </header>
 
-  <main>
+  <div class="drawer" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu" hidden>
+    <nav class="drawer__nav" aria-label="Mobile navigation">
+      <a href="#top" data-drawer-close>Home</a>
+      <a href="#work" data-drawer-close>Work</a>
+      <a href="#profile" data-drawer-close>Profile</a>
+      <a href="#skills" data-drawer-close>Skills</a>
+      <a href="#contact" data-drawer-close>Contact</a>
+    </nav>
+    <div class="drawer__foot">
+      <a href="https://github.com/Lonewolf-dev-13/Test" target="_blank" rel="noopener noreferrer">GitHub · Lonewolf-dev-13</a>
+    </div>
+  </div>
+
+  <main id="top">
     <section class="hero">
-      <span class="eyebrow">Welcome</span>
-      <h1>Your landing page is live on Vercel.</h1>
-      <p class="subtitle">
-        Connected from your GitHub repository <strong>Test</strong> and ready to customize.
-        Push any commit to update this site automatically.
-      </p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#features">Explore Setup</a>
-        <a class="btn btn-secondary" href="https://vercel.com/docs" target="_blank" rel="noopener noreferrer">Vercel Docs</a>
+      <div class="scene" aria-hidden="true">
+        <div class="scene__layer" data-depth="0.02">
+          <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice">
+            <defs>
+              <linearGradient id="skyWash" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e4e4e2" />
+                <stop offset="100%" stop-color="#d5d5d0" />
+              </linearGradient>
+            </defs>
+            <rect width="1440" height="760" fill="url(#skyWash)" />
+            <circle cx="1090" cy="185" r="78" fill="#f2f1ed" />
+          </svg>
+        </div>
+
+        <div class="scene__layer" data-depth="0.045">
+          <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice">
+            <path d="M0 470 Q240 365 490 430 T980 390 T1440 440 L1440 760 L0 760 Z" fill="#cbcbc4" />
+          </svg>
+        </div>
+
+        <div class="scene__layer" data-depth="0.08">
+          <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice">
+            <path d="M0 545 Q310 435 640 520 T1240 480 L1440 515 L1440 760 L0 760 Z" fill="#a8a8a0" />
+          </svg>
+        </div>
+
+        <div class="scene__layer" data-depth="0.12">
+          <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice">
+            <path d="M0 635 Q240 570 520 620 Q820 675 1120 590 Q1300 550 1440 605 L1440 760 L0 760 Z" fill="#32322e" />
+            <path d="M688 532 C696 512 720 512 728 532 L738 615 L678 615 Z" fill="#181816" />
+            <circle cx="708" cy="502" r="16" fill="#181816" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero__inner">
+        <p class="eyebrow">Digital Craft · Web &amp; Interaction</p>
+        <h1>Thoughtful interfaces built with precision and speed.</h1>
+        <p class="hero__lead">
+          Designing clean editorial layouts, tactile motion, and fast production websites
+          connected directly from GitHub to Vercel.
+        </p>
+        <div class="hero__actions">
+          <a class="ink-btn" href="#work"><span>Explore Work</span></a>
+          <a class="ink-btn ink-btn--ghost" href="#profile"><span>About Studio</span></a>
+        </div>
       </div>
     </section>
 
-    <section id="features" class="grid">
-      <article class="card">
-        <h2>GitHub Connected</h2>
-        <p>Every push to your main branch can trigger an automatic production deployment.</p>
-      </article>
-      <article class="card">
-        <h2>Zero-Config Fast</h2>
-        <p>Clean, responsive static HTML &amp; CSS served directly over Vercel's edge network.</p>
-      </article>
-      <article class="card">
-        <h2>Easy to Customize</h2>
-        <p>Edit <code>index.html</code> to tailor the copy, colors, sections, or connect a framework later.</p>
-      </article>
+    <section class="section" id="work" data-reveal>
+      <div class="section__head">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Recent builds &amp; visual experiments.</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="card__num">01</span>
+          <h3>Editorial Portfolio</h3>
+          <p>Layered parallax storytelling paired with crisp typography and lightweight edge delivery.</p>
+          <span class="card__tag">HTML · CSS · Motion</span>
+        </article>
+        <article class="card">
+          <span class="card__num">02</span>
+          <h3>Design System</h3>
+          <p>Reusable tokens, accessible navigation drawers, and responsive layout primitives.</p>
+          <span class="card__tag">UI Systems · Tokens</span>
+        </article>
+        <article class="card">
+          <span class="card__num">03</span>
+          <h3>Edge Deployment</h3>
+          <p>Automated continuous delivery from GitHub commits to live global Vercel previews.</p>
+          <span class="card__tag">GitHub · Vercel</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--split" id="profile" data-reveal>
+      <div>
+        <p class="eyebrow">Profile</p>
+        <h2>Crafting calm, memorable digital spaces.</h2>
+      </div>
+      <div class="prose">
+        <p>
+          Built under <strong>LoneWolf</strong>, this project combines a warm paper-toned aesthetic
+          with zero-dependency interactive motion. Every layer responds subtly to cursor depth
+          and scroll rhythm while keeping performance effortless.
+        </p>
+        <p>
+          Hosted from the <code>Test</code> repository on GitHub and continuously deployed on Vercel.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="skills" data-reveal>
+      <div class="section__head">
+        <p class="eyebrow">Capabilities</p>
+        <h2>Tools &amp; disciplines.</h2>
+      </div>
+      <ul class="skill-grid">
+        <li><span>Interface Design</span><strong>Visual Hierarchy &amp; Layout</strong></li>
+        <li><span>Frontend Craft</span><strong>Semantic HTML, Modern CSS &amp; JS</strong></li>
+        <li><span>Motion</span><strong>Parallax Depth &amp; Scroll Reveals</strong></li>
+        <li><span>Shipping</span><strong>GitHub Workflows &amp; Vercel Edge</strong></li>
+      </ul>
+    </section>
+
+    <section class="section cta" id="contact" data-reveal>
+      <p class="eyebrow">Get in Touch</p>
+      <h2>Ready to customize and ship your next idea.</h2>
+      <div class="hero__actions">
+        <a class="ink-btn" href="https://github.com/Lonewolf-dev-13/Test" target="_blank" rel="noopener noreferrer">
+          <span>View Repository</span>
+        </a>
+        <a class="ink-btn ink-btn--ghost" href="#top"><span>Back to Top</span></a>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <span>Project: Test</span>
-    <span>Built for GitHub + Vercel</span>
+  <footer class="site-footer">
+    <span>LoneWolf · Test</span>
+    <span>Deployed on Vercel</span>
   </footer>
+
+  <script src="./app.js" defer></script>
 </body>
 </html>
