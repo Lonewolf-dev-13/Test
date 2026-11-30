@@ -199,6 +199,9 @@ img {
 .drawer__foot {
   border-top: 1px solid rgba(228, 228, 226, 0.2);
   padding-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
   font-size: 0.95rem;
   color: rgba(228, 228, 226, 0.8);
 }
@@ -291,8 +294,8 @@ img {
 .char-anchor {
   position: absolute;
   left: 53%;
-  bottom: 29%;
-  width: 21%;
+  bottom: 33.5%;
+  width: 17%;
   transform: translateX(-50%);
   pointer-events: none;
 }
@@ -492,6 +495,18 @@ h2 {
 .work-card p {
   font-size: 0.94rem;
   color: var(--muted);
+  flex: 1;
+}
+
+.work-card__meta {
+  margin-top: 0.75rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ink);
 }
 
 /* Profile + Blossom Tree */
@@ -676,7 +691,39 @@ h2 {
 .contact-lake__lead {
   color: var(--night-muted);
   max-width: 48ch;
+  margin-bottom: 1.75rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2.5rem;
   margin-bottom: 2rem;
+}
+
+.contact-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.contact-detail span {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--night-muted);
+}
+
+.contact-detail strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--night-ink);
+}
+
+.contact-detail:hover strong {
+  text-decoration: underline;
 }
 
 .contact-lake__actions {
