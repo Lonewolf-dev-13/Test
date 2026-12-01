@@ -32,15 +32,6 @@ if (!reduceMotion && layers.length) {
   }, { passive: true });
 }
 
-// Gentle periodic blink for hero character
-const charLayer = document.querySelector(".char-anchor");
-if (!reduceMotion && charLayer) {
-  setInterval(() => {
-    charLayer.classList.add("is-blinking");
-    setTimeout(() => charLayer.classList.remove("is-blinking"), 220);
-  }, 4600);
-}
-
 // Section reveal on scroll
 const revealItems = document.querySelectorAll("[data-reveal]");
 if (!reduceMotion && "IntersectionObserver" in window) {
@@ -51,7 +42,7 @@ if (!reduceMotion && "IntersectionObserver" in window) {
         observer.unobserve(entry.target);
       }
     }
-  }, { threshold: 0.12 });
+  }, { threshold: 0.1 });
 
   revealItems.forEach((el) => observer.observe(el));
 } else {
@@ -102,3 +93,11 @@ if (copyBtn) {
     }
   });
 }
+
+// Save / Print PDF resume
+document.querySelectorAll("[data-print-resume]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-reveal]").forEach((el) => el.classList.add("is-visible"));
+    window.print();
+  });
+});
